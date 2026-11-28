@@ -1,0 +1,45 @@
+--------- beginning of main
+11-28 14:02:11.700  8123  8123 I FA      : App measurement initialized, version: 102001
+11-28 14:02:12.400  8123  8123 I FA      : To enable faster debug mode event logging run:
+11-28 14:02:13.100  8123  8123 D FA      : Debug-level message logging enabled
+11-28 14:02:13.800  8123  8123 I FA      : Logging event (FE): first_open(_f), Bundle[{ga_event_origin(_o)=auto, ga_session_id(_sid)=1764331331, ga_session_number(_sno)=1}]
+11-28 14:02:14.500  8123  8201 V FA-SVC  : Logging event: origin=auto,name=first_open(_f),params=Bundle[{ga_event_origin(_o)=auto, ga_session_id(_sid)=1764331331, ga_session_number(_sno)=1}]
+11-28 14:02:15.200  8123  8123 I FA      : Logging event (FE): session_start(_s), Bundle[{ga_event_origin(_o)=auto, ga_session_id(_sid)=1764331331, ga_session_number(_sno)=1}]
+11-28 14:02:15.900  8123  8201 V FA-SVC  : Logging event: origin=auto,name=session_start(_s),params=Bundle[{ga_event_origin(_o)=auto, ga_session_id(_sid)=1764331331, ga_session_number(_sno)=1}]
+11-28 14:02:16.600  8123  8201 V FA-SVC  : Setting user property: ga_session_id(_sid), 1764331331
+11-28 14:02:17.300  8123  8123 I FA      : Logging event (FE): screen_view(_vs), Bundle[{ga_event_origin(_o)=app, screen_name(_sn)=Home, screen_class(_sc)=MainActivity}]
+11-28 14:02:18.000  8123  8201 V FA-SVC  : Logging event: origin=app,name=screen_view(_vs),params=Bundle[{ga_event_origin(_o)=app, screen_name(_sn)=Home, screen_class(_sc)=MainActivity}]
+11-28 14:02:18.700  8123  8123 I FA      : Logging event (FE): tutorial_complete, Bundle[{ga_event_origin(_o)=app, step_count=4}]
+11-28 14:02:19.400  8123  8201 V FA-SVC  : Logging event: origin=app,name=tutorial_complete,params=Bundle[{ga_event_origin(_o)=app, step_count=4}]
+11-28 14:02:20.100  8123  8123 I FA      : Logging event (FE): login, Bundle[{ga_event_origin(_o)=app, method=google}]
+11-28 14:02:20.800  8123  8201 V FA-SVC  : Logging event: origin=app,name=login,params=Bundle[{ga_event_origin(_o)=app, method=google}]
+11-28 14:02:21.500  8123  8201 V FA-SVC  : Setting user property: user_tier, free
+11-28 14:02:22.200  8123  8123 I FA      : Logging event (FE): screen_view(_vs), Bundle[{ga_event_origin(_o)=app, screen_name(_sn)=Search, screen_class(_sc)=SearchActivity}]
+11-28 14:02:22.900  8123  8201 V FA-SVC  : Logging event: origin=app,name=screen_view(_vs),params=Bundle[{ga_event_origin(_o)=app, screen_name(_sn)=Search, screen_class(_sc)=SearchActivity}]
+11-28 14:02:23.600  8123  8123 I FA      : Logging event (FE): search, Bundle[{ga_event_origin(_o)=app, search_term=canvas tote}]
+11-28 14:02:24.300  8123  8201 V FA-SVC  : Logging event: origin=app,name=search,params=Bundle[{ga_event_origin(_o)=app, search_term=canvas tote}]
+11-28 14:02:25.000  8123  8123 I FA      : Logging event (FE): view_item_list, Bundle[{ga_event_origin(_o)=app, item_list_name=Search results, items=[Bundle[{item_id=SKU-1001, item_name=Canvas Tote}], Bundle[{item_id=SKU-1002, item_name=Canvas Tote XL}]]}]
+11-28 14:02:25.700  8123  8201 V FA-SVC  : Logging event: origin=app,name=view_item_list,params=Bundle[{ga_event_origin(_o)=app, item_list_name=Search results, items=[Bundle[{item_id=SKU-1001, item_name=Canvas Tote}], Bundle[{item_id=SKU-1002, item_name=Canvas Tote XL}]]}]
+11-28 14:02:26.400  8123  8123 I FA      : Logging event (FE): select_item, Bundle[{ga_event_origin(_o)=app, item_list_name=Search results, items=[Bundle[{item_id=SKU-1001, item_name=Canvas Tote}]]}]
+11-28 14:02:27.100  8123  8201 V FA-SVC  : Logging event: origin=app,name=select_item,params=Bundle[{ga_event_origin(_o)=app, item_list_name=Search results, items=[Bundle[{item_id=SKU-1001, item_name=Canvas Tote}]]}]
+11-28 14:02:27.800  8123  8123 I FA      : Logging event (FE): view_item, Bundle[{ga_event_origin(_o)=app, currency=USD, value=19.99, items=[Bundle[{item_id=SKU-1001, item_name=Canvas Tote, price=19.99, quantity=1}]]}]
+11-28 14:02:28.500  8123  8201 V FA-SVC  : Logging event: origin=app,name=view_item,params=Bundle[{ga_event_origin(_o)=app, currency=USD, value=19.99, items=[Bundle[{item_id=SKU-1001, item_name=Canvas Tote, price=19.99, quantity=1}]]}]
+11-28 14:02:29.200  8123  8123 I FA      : Logging event (FE): add_to_cart(_add), Bundle[{ga_event_origin(_o)=app, value=19.99, items=[Bundle[{item_id=SKU-1001, item_name=Canvas Tote, price=19.99, quantity=1}]]}]
+11-28 14:02:29.900  8123  8201 V FA-SVC  : Logging event: origin=app,name=add_to_cart(_add),params=Bundle[{ga_event_origin(_o)=app, value=19.99, items=[Bundle[{item_id=SKU-1001, item_name=Canvas Tote, price=19.99, quantity=1}]]}]
+11-28 14:02:30.600  8123  8123 I FA      : Logging event (FE): user_engagement(_e), Bundle[{ga_event_origin(_o)=auto, engagement_time_msec(_et)=48211}]
+11-28 14:02:31.300  8123  8201 V FA-SVC  : Logging event: origin=auto,name=user_engagement(_e),params=Bundle[{ga_event_origin(_o)=auto, engagement_time_msec(_et)=48211}]
+11-28 14:02:32.000  8123  8123 I FA      : Logging event (FE): screen_view(_vs), Bundle[{ga_event_origin(_o)=app, screen_name(_sn)=Cart, screen_class(_sc)=CartActivity}]
+11-28 14:02:32.700  8123  8201 V FA-SVC  : Logging event: origin=app,name=screen_view(_vs),params=Bundle[{ga_event_origin(_o)=app, screen_name(_sn)=Cart, screen_class(_sc)=CartActivity}]
+11-28 14:02:33.400  8123  8123 I FA      : Logging event (FE): begin_checkout, Bundle[{ga_event_origin(_o)=app, currency=USD, value=19.99, items=[Bundle[{item_id=SKU-1001, item_name=Canvas Tote, price=19.99, quantity=1}]]}]
+11-28 14:02:34.100  8123  8201 V FA-SVC  : Logging event: origin=app,name=begin_checkout,params=Bundle[{ga_event_origin(_o)=app, currency=USD, value=19.99, items=[Bundle[{item_id=SKU-1001, item_name=Canvas Tote, price=19.99, quantity=1}]]}]
+11-28 14:02:34.800  8123  8123 I FA      : Logging event (FE): add_payment_info, Bundle[{ga_event_origin(_o)=app, currency=USD, value=19.99, payment_type=card}]
+11-28 14:02:35.500  8123  8201 V FA-SVC  : Logging event: origin=app,name=add_payment_info,params=Bundle[{ga_event_origin(_o)=app, currency=USD, value=19.99, payment_type=card}]
+11-28 14:02:36.200  8123  8123 I FA      : Logging event (FE): purchase(_pur), Bundle[{ga_event_origin(_o)=app, transaction_id=T-00042, currency=USD, value=19.99, tax=1.6, shipping=0, items=[Bundle[{item_id=SKU-1001, item_name=Canvas Tote, price=19.99, quantity=1}]]}]
+11-28 14:02:36.900  8123  8201 V FA-SVC  : Logging event: origin=app,name=purchase(_pur),params=Bundle[{ga_event_origin(_o)=app, transaction_id=T-00042, currency=USD, value=19.99, tax=1.6, shipping=0, items=[Bundle[{item_id=SKU-1001, item_name=Canvas Tote, price=19.99, quantity=1}]]}]
+11-28 14:02:37.600  8123  8201 V FA-SVC  : Upload scheduled in approximately ms: 3600000
+11-28 14:02:38.300  8123  8123 I FA      : Logging event (FE): screen_view(_vs), Bundle[{ga_event_origin(_o)=app, screen_name(_sn)=Order Confirmation, screen_class(_sc)=ConfirmationActivity}]
+11-28 14:02:39.000  8123  8201 V FA-SVC  : Logging event: origin=app,name=screen_view(_vs),params=Bundle[{ga_event_origin(_o)=app, screen_name(_sn)=Order Confirmation, screen_class(_sc)=ConfirmationActivity}]
+11-28 14:02:39.700  8123  8123 I FA      : Logging event (FE): user_engagement(_e), Bundle[{ga_event_origin(_o)=auto, engagement_time_msec(_et)=31877}]
+11-28 14:02:40.400  8123  8201 V FA-SVC  : Logging event: origin=auto,name=user_engagement(_e),params=Bundle[{ga_event_origin(_o)=auto, engagement_time_msec(_et)=31877}]
+11-28 14:02:41.100  8123  8201 V FA-SVC  : Uploading data. app, uncompressed size, data: com.example.shopdemo, 2143,
+11-28 14:02:41.800  8123  8201 V FA-SVC  : Successful upload. Got network response. code, size: 204, 0

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Firebase Event QA – Shop demo – onboarding &amp; checkout (v1.4)</title>
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--fg:#1b1f24;--mut:#5f6b7a;--line:#e3e7ec;--zebra:#f9fafb;
+--pass:#13795b;--pass-bg:#e6f4ee;--fail:#c62828;--fail-bg:#fdecec;--accent:#3157d5;--code:#f1f3f6}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1216;--card:#171b21;--fg:#e6e9ee;--mut:#97a1ae;
+--line:#2a3039;--zebra:#1b2027;--pass:#4cc38a;--pass-bg:#15291f;--fail:#ff6b6b;--fail-bg:#311a1c;
+--accent:#7b9bff;--code:#1f252d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:28px 16px 48px}
+h1{font-size:22px;margin:0 0 4px}h2{font-size:16px;margin:32px 0 10px}
+.meta{color:var(--mut);font-size:13px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.tile b{display:block;font-size:26px;line-height:1.2}.tile span{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.verdict{display:inline-block;padding:4px 12px;border-radius:999px;font-weight:700;font-size:13px}
+.PASS{color:var(--pass);background:var(--pass-bg)}.FAIL{color:var(--fail);background:var(--fail-bg)}
+.wrap{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:auto;max-height:70vh}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{position:sticky;top:0;background:var(--card);font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em;z-index:1}
+tbody tr:nth-child(even){background:var(--zebra)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.badge{display:inline-block;min-width:44px;text-align:center;padding:2px 8px;border-radius:6px;font-weight:700;font-size:12px}
+code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px}
+code{background:var(--code);padding:1px 5px;border-radius:4px}
+ul.r{margin:0;padding-left:18px;color:var(--fail)}
+details summary{cursor:pointer;color:var(--accent);font-size:12.5px}
+pre{margin:6px 0 0;padding:8px 10px;background:var(--code);border-radius:6px;white-space:pre-wrap;word-break:break-word;font-size:12px}
+.desc{color:var(--mut);font-size:12.5px}
+footer{margin-top:32px;color:var(--mut);font-size:12px}
+</style></head>
+<body><main>
+<h1>Firebase Event QA <span class="verdict FAIL">FAIL</span></h1>
+<div class="meta">Spec: <b>Shop demo – onboarding &amp; checkout (v1.4)</b> · Log: <code>examples/demo_logcat.txt</code>
+· Generated 2026-11-28 12:12</div>
+
+<div class="tiles">
+<div class="tile"><span>Spec events</span><b>10</b></div>
+<div class="tile"><span>Passed</span><b style="color:var(--pass)">7</b></div>
+<div class="tile"><span>Failed</span><b style="color:var(--fail)">3</b></div>
+<div class="tile"><span>Captured events</span><b>18</b></div>
+<div class="tile"><span>Not in spec</span><b>6</b></div>
+</div>
+
+<h2>Spec results</h2>
+<div class="wrap"><table>
+<thead><tr><th>Status</th><th>Event</th><th>Fired</th><th>Params checked</th><th>Details</th></tr></thead>
+<tbody><tr><td><span class='badge PASS'>PASS</span></td><td><code>screen_view</code><div class='desc'>Home screen is tracked on launch</div></td><td class='n'>4</td><td class='mono'>screen_name, screen_class</td><td><details><summary>matched instance · line 10 · 11-28 14:02:17.300</summary><pre>{
+  &quot;ga_event_origin&quot;: &quot;app&quot;,
+  &quot;screen_name&quot;: &quot;Home&quot;,
+  &quot;screen_class&quot;: &quot;MainActivity&quot;
+}</pre></details></td></tr><tr><td><span class='badge PASS'>PASS</span></td><td><code>tutorial_complete</code></td><td class='n'>1</td><td class='mono'>step_count</td><td><details><summary>matched instance · line 12 · 11-28 14:02:18.700</summary><pre>{
+  &quot;ga_event_origin&quot;: &quot;app&quot;,
+  &quot;step_count&quot;: 4
+}</pre></details></td></tr><tr><td><span class='badge PASS'>PASS</span></td><td><code>login</code></td><td class='n'>1</td><td class='mono'>method</td><td><details><summary>matched instance · line 14 · 11-28 14:02:20.100</summary><pre>{
+  &quot;ga_event_origin&quot;: &quot;app&quot;,
+  &quot;method&quot;: &quot;google&quot;
+}</pre></details></td></tr><tr><td><span class='badge PASS'>PASS</span></td><td><code>search</code></td><td class='n'>1</td><td class='mono'>search_term</td><td><details><summary>matched instance · line 19 · 11-28 14:02:23.600</summary><pre>{
+  &quot;ga_event_origin&quot;: &quot;app&quot;,
+  &quot;search_term&quot;: &quot;canvas tote&quot;
+}</pre></details></td></tr><tr><td><span class='badge PASS'>PASS</span></td><td><code>view_item</code></td><td class='n'>1</td><td class='mono'>currency, value, items</td><td><details><summary>matched instance · line 25 · 11-28 14:02:27.800</summary><pre>{
+  &quot;ga_event_origin&quot;: &quot;app&quot;,
+  &quot;currency&quot;: &quot;USD&quot;,
+  &quot;value&quot;: 19.99,
+  &quot;items&quot;: [
+    {
+      &quot;item_id&quot;: &quot;SKU-1001&quot;,
+      &quot;item_name&quot;: &quot;Canvas Tote&quot;,
+      &quot;price&quot;: 19.99,
+      &quot;quantity&quot;: 1
+    }
+  ]
+}</pre></details></td></tr><tr><td><span class='badge FAIL'>FAIL</span></td><td><code>add_to_cart</code><div class='desc'>Ecommerce events need currency when value is set</div></td><td class='n'>1</td><td class='mono'>currency, value, items</td><td><ul class=r><li>missing param &#x27;currency&#x27;</li></ul><details><summary>closest instance · line 27 · 11-28 14:02:29.200</summary><pre>{
+  &quot;ga_event_origin&quot;: &quot;app&quot;,
+  &quot;value&quot;: 19.99,
+  &quot;items&quot;: [
+    {
+      &quot;item_id&quot;: &quot;SKU-1001&quot;,
+      &quot;item_name&quot;: &quot;Canvas Tote&quot;,
+      &quot;price&quot;: 19.99,
+      &quot;quantity&quot;: 1
+    }
+  ]
+}</pre></details></td></tr><tr><td><span class='badge PASS'>PASS</span></td><td><code>begin_checkout</code></td><td class='n'>1</td><td class='mono'>currency, value, items</td><td><details><summary>matched instance · line 33 · 11-28 14:02:33.400</summary><pre>{
+  &quot;ga_event_origin&quot;: &quot;app&quot;,
+  &quot;currency&quot;: &quot;USD&quot;,
+  &quot;value&quot;: 19.99,
+  &quot;items&quot;: [
+    {
+      &quot;item_id&quot;: &quot;SKU-1001&quot;,
+      &quot;item_name&quot;: &quot;Canvas Tote&quot;,
+      &quot;price&quot;: 19.99,
+      &quot;quantity&quot;: 1
+    }
+  ]
+}</pre></details></td></tr><tr><td><span class='badge FAIL'>FAIL</span></td><td><code>purchase</code></td><td class='n'>1</td><td class='mono'>transaction_id, currency, value, coupon?, items</td><td><ul class=r><li>&#x27;transaction_id&#x27;=&#x27;T-00042&#x27; does not match /^T-\d{6}$/</li></ul><details><summary>closest instance · line 37 · 11-28 14:02:36.200</summary><pre>{
+  &quot;ga_event_origin&quot;: &quot;app&quot;,
+  &quot;transaction_id&quot;: &quot;T-00042&quot;,
+  &quot;currency&quot;: &quot;USD&quot;,
+  &quot;value&quot;: 19.99,
+  &quot;tax&quot;: 1.6,
+  &quot;shipping&quot;: 0,
+  &quot;items&quot;: [
+    {
+      &quot;item_id&quot;: &quot;SKU-1001&quot;,
+      &quot;item_name&quot;: &quot;Canvas Tote&quot;,
+      &quot;price&quot;: 19.99,
+      &quot;quantity&quot;: 1
+    }
+  ]
+}</pre></details></td></tr><tr><td><span class='badge FAIL'>FAIL</span></td><td><code>share</code><div class='desc'>Share button on the order confirmation screen</div></td><td class='n'>0</td><td class='mono'>method, content_type</td><td><ul class=r><li>event not fired</li></ul></td></tr><tr><td><span class='badge PASS'>PASS</span></td><td><code>app_exception</code><div class='desc'>No crash/exception events during the flow</div></td><td class='n'>0</td><td class='mono'>must not fire</td><td></td></tr></tbody></table></div>
+
+<h2>Captured but not in spec</h2>
+<div class="wrap"><table><thead><tr><th>Event</th><th>Count</th></tr></thead>
+<tbody><tr><td><code>user_engagement</code></td><td class='n'>2</td></tr><tr><td><code>add_payment_info</code></td><td class='n'>1</td></tr><tr><td><code>first_open</code></td><td class='n'>1</td></tr><tr><td><code>select_item</code></td><td class='n'>1</td></tr><tr><td><code>session_start</code></td><td class='n'>1</td></tr><tr><td><code>view_item_list</code></td><td class='n'>1</td></tr></tbody></table></div>
+
+<h2>Event timeline</h2>
+<div class="wrap"><table><thead><tr><th>Line</th><th>Time (device)</th><th>Event</th><th>Src</th><th>Params</th></tr></thead>
+<tbody><tr><td class='n mono'>5</td><td class='mono'>11-28 14:02:13.800</td><td><code>first_open</code></td><td class='mono'>FE</td><td class='mono'>ga_event_origin=auto, ga_session_id=1764331331, ga_session_number=1</td></tr><tr><td class='n mono'>7</td><td class='mono'>11-28 14:02:15.200</td><td><code>session_start</code></td><td class='mono'>FE</td><td class='mono'>ga_event_origin=auto, ga_session_id=1764331331, ga_session_number=1</td></tr><tr><td class='n mono'>10</td><td class='mono'>11-28 14:02:17.300</td><td><code>screen_view</code></td><td class='mono'>FE</td><td class='mono'>ga_event_origin=app, screen_name=Home, screen_class=MainActivity</td></tr><tr><td class='n mono'>12</td><td class='mono'>11-28 14:02:18.700</td><td><code>tutorial_complete</code></td><td class='mono'>FE</td><td class='mono'>ga_event_origin=app, step_count=4</td></tr><tr><td class='n mono'>14</td><td class='mono'>11-28 14:02:20.100</td><td><code>login</code></td><td class='mono'>FE</td><td class='mono'>ga_event_origin=app, method=google</td></tr><tr><td class='n mono'>17</td><td class='mono'>11-28 14:02:22.200</td><td><code>screen_view</code></td><td class='mono'>FE</td><td class='mono'>ga_event_origin=app, screen_name=Search, screen_class=SearchActivity</td></tr><tr><td class='n mono'>19</td><td class='mono'>11-28 14:02:23.600</td><td><code>search</code></td><td class='mono'>FE</td><td class='mono'>ga_event_origin=app, search_term=canvas tote</td></tr><tr><td class='n mono'>21</td><td class='mono'>11-28 14:02:25.000</td><td><code>view_item_list</code></td><td class='mono'>FE</td><td class='mono'>ga_event_origin=app, item_list_name=Search results, items=[{&#x27;item_id&#x27;: &#x27;SKU-1001&#x27;, &#x27;item_name&#x27;: &#x27;Canvas Tote&#x27;}, {&#x27;item_id&#x27;: &#x27;SKU-1002&#x27;, &#x27;item_name&#x27;: &#x27;Canvas Tote XL&#x27;}]</td></tr><tr><td class='n mono'>23</td><td class='mono'>11-28 14:02:26.400</td><td><code>select_item</code></td><td class='mono'>FE</td><td class='mono'>ga_event_origin=app, item_list_name=Search results, items=[{&#x27;item_id&#x27;: &#x27;SKU-1001&#x27;, &#x27;item_name&#x27;: &#x27;Canvas Tote&#x27;}]</td></tr><tr><td class='n mono'>25</td><td class='mono'>11-28 14:02:27.800</td><td><code>view_item</code></td><td class='mono'>FE</td><td class='mono'>ga_event_origin=app, currency=USD, value=19.99, items=[{&#x27;item_id&#x27;: &#x27;SKU-1001&#x27;, &#x27;item_name&#x27;: &#x27;Canvas Tote&#x27;, &#x27;price&#x27;: 19.99, &#x27;quantity&#x27;: 1}]</td></tr><tr><td class='n mono'>27</td><td class='mono'>11-28 14:02:29.200</td><td><code>add_to_cart</code></td><td class='mono'>FE</td><td class='mono'>ga_event_origin=app, value=19.99, items=[{&#x27;item_id&#x27;: &#x27;SKU-1001&#x27;, &#x27;item_name&#x27;: &#x27;Canvas Tote&#x27;, &#x27;price&#x27;: 19.99, &#x27;quantity&#x27;: 1}]</td></tr><tr><td class='n mono'>29</td><td class='mono'>11-28 14:02:30.600</td><td><code>user_engagement</code></td><td class='mono'>FE</td><td class='mono'>ga_event_origin=auto, engagement_time_msec=48211</td></tr><tr><td class='n mono'>31</td><td class='mono'>11-28 14:02:32.000</td><td><code>screen_view</code></td><td class='mono'>FE</td><td class='mono'>ga_event_origin=app, screen_name=Cart, screen_class=CartActivity</td></tr><tr><td class='n mono'>33</td><td class='mono'>11-28 14:02:33.400</td><td><code>begin_checkout</code></td><td class='mono'>FE</td><td class='mono'>ga_event_origin=app, currency=USD, value=19.99, items=[{&#x27;item_id&#x27;: &#x27;SKU-1001&#x27;, &#x27;item_name&#x27;: &#x27;Canvas Tote&#x27;, &#x27;price&#x27;: 19.99, &#x27;quantity&#x27;: 1}]</td></tr><tr><td class='n mono'>35</td><td class='mono'>11-28 14:02:34.800</td><td><code>add_payment_info</code></td><td class='mono'>FE</td><td class='mono'>ga_event_origin=app, currency=USD, value=19.99, payment_type=card</td></tr><tr><td class='n mono'>37</td><td class='mono'>11-28 14:02:36.200</td><td><code>purchase</code></td><td class='mono'>FE</td><td class='mono'>ga_event_origin=app, transaction_id=T-00042, currency=USD, value=19.99, tax=1.6, shipping=0, items=[{&#x27;item_id&#x27;: &#x27;SKU-1001&#x27;, &#x27;item_name&#x27;: &#x27;Canvas Tote&#x27;, &#x27;price&#x27;: 19.99, &#x27;quantity&#x27;: 1}]</td></tr><tr><td class='n mono'>40</td><td class='mono'>11-28 14:02:38.300</td><td><code>screen_view</code></td><td class='mono'>FE</td><td class='mono'>ga_event_origin=app, screen_name=Order Confirmation, screen_class=ConfirmationActivity</td></tr><tr><td class='n mono'>42</td><td class='mono'>11-28 14:02:39.700</td><td><code>user_engagement</code></td><td class='mono'>FE</td><td class='mono'>ga_event_origin=auto, engagement_time_msec=31877</td></tr></tbody></table></div>
+
+<footer>firebase-event-qa v0.1.0 · "?" marks optional params · SDK params (ga_*, _*) are ignored in strict mode</footer>
+</main></body></html>

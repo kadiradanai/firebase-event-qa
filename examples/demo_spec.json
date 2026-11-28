@@ -1,0 +1,74 @@
+{
+  "name": "Shop demo – onboarding & checkout (v1.4)",
+  "events": [
+    {
+      "name": "screen_view",
+      "description": "Home screen is tracked on launch",
+      "params": {
+        "screen_name": "Home",
+        "screen_class": { "type": "string" }
+      }
+    },
+    {
+      "name": "tutorial_complete",
+      "params": { "step_count": { "type": "integer", "min": 1 } }
+    },
+    {
+      "name": "login",
+      "params": { "method": { "one_of": ["email", "google", "apple"] } }
+    },
+    {
+      "name": "search",
+      "params": { "search_term": { "type": "string" } }
+    },
+    {
+      "name": "view_item",
+      "params": {
+        "currency": { "one_of": ["USD", "EUR"] },
+        "value": { "type": "number", "min": 0 },
+        "items": { "type": "array" }
+      }
+    },
+    {
+      "name": "add_to_cart",
+      "description": "Ecommerce events need currency when value is set",
+      "params": {
+        "currency": { "one_of": ["USD", "EUR"] },
+        "value": { "type": "number", "min": 0 },
+        "items": { "type": "array" }
+      }
+    },
+    {
+      "name": "begin_checkout",
+      "params": {
+        "currency": { "one_of": ["USD", "EUR"] },
+        "value": { "type": "number", "min": 0 },
+        "items": { "type": "array" }
+      }
+    },
+    {
+      "name": "purchase",
+      "max_count": 1,
+      "params": {
+        "transaction_id": { "pattern": "^T-\\d{6}$", "description": "T- plus 6 digits" },
+        "currency": { "one_of": ["USD", "EUR"] },
+        "value": { "type": "number", "min": 0.01 },
+        "coupon": { "type": "string", "optional": true },
+        "items": { "type": "array" }
+      }
+    },
+    {
+      "name": "share",
+      "description": "Share button on the order confirmation screen",
+      "params": {
+        "method": { "type": "string" },
+        "content_type": "order"
+      }
+    },
+    {
+      "name": "app_exception",
+      "description": "No crash/exception events during the flow",
+      "absent": true
+    }
+  ]
+}

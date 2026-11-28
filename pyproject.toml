@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "firebase-event-qa"
+version = "0.1.0"
+description = "Check Firebase Analytics events in Android logcat against a spec and get a PASS/FAIL report."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+yaml = ["pyyaml"]
+
+[project.scripts]
+firebase-event-qa = "firebase_event_qa.cli:main"
+
+[tool.setuptools]
+packages = ["firebase_event_qa"]

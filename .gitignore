@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Local captures and reports (keep the committed sample in docs/)
+logcat_*.txt
+capture*.txt
+*_report.html
+!docs/demo_report.html
+report.html
+
+# Secrets / env
+.env
+.env.*
+*.json.key
+google-services.json
+GoogleService-Info.plist
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
